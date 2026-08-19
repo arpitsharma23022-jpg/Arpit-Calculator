@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Arpit Calculator</title>
+<style>
+body{background:#ffd6e7;text-align:center;font-family:Comic Sans MS}
+.box{background:#fff176;width:260px;margin:40px auto;padding:20px;border-radius:30px;box-shadow:6px 6px #ff69b4}
+.logo{margin:auto;width:60px;height:60px;border-radius:50%;background:#ff69b4;color:white;font-size:28px;font-weight:bold;line-height:60px}
+h2{color:#7c3aed}
+.dev{color:#555;font-size:14px}
+input{width:220px;height:45px;border:4px solid #ff69b4;border-radius:15px;font-size:25px}
+button{width:50px;height:50px;margin:4px;border:0;border-radius:15px;background:#7dd3fc;font-size:20px;font-weight:bold}
+button:hover{background:#ff8fab;transform:scale(1.1)}
+</style>
+</head>
+<body>
+
+<div class="box">
+<div class="logo">AS</div>
+<h2>🌈 Arpit Calculator 🧮</h2>
+<p class="dev">👨‍💻 Developer: <b>Arpit Sharma</b></p>
+
+<input id="d" readonly><br><br>
+
+<button onclick="d.value=''">🗑️</button>
+<button onclick="d.value+='+'">➕</button>
+<button onclick="d.value+='-'">➖</button>
+<button onclick="d.value+='*'">✖️</button><br>
+
+<button onclick="d.value+='7'">7</button>
+<button onclick="d.value+='8'">8</button>
+<button onclick="d.value+='9'">9</button>
+<button onclick="d.value+='/'">➗</button><br>
+
+<button onclick="d.value+='4'">4</button>
+<button onclick="d.value+='5'">5</button>
+<button onclick="d.value+='6'">6</button>
+<button onclick="d.value=eval(d.value)">💥</button><br>
+
+<button onclick="d.value+='1'">1</button>
+<button onclick="d.value+='2'">2</button>
+<button onclick="d.value+='3'">3</button>
+<button onclick="d.value+='0'">0</button>
+</div>
+
+</body>
+</html>
